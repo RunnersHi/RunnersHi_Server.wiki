@@ -1,0 +1,28 @@
+# 🏃 유저
+기능  | 뷰 | URL | method
+------------- | ------------- | ------------- | ------------- 
+로그인  | 로그인 | /users/login | POST
+회원가입 | 회원가입 | /users/register| POST
+중복확인 | 중복확인 버튼 | /users/duplicates | POST
+마이페이지 | 마이페이지 | /users/myProfile | GET
+프로필 수정 | 프로필 수정 | /users/modify | POST
+다른 유저 프로필 조회 | 다른 유저 프로필 조회 | /users/profile/:id | GET
+다른 유저 badge 조회 | 다른 유저 프로필 조회 | /users/profile/:id | GET
+
+
+# 📝 기록
+기능  | 뷰 | URL | method
+------------- | ------------- | ------------- | ------------- 
+나의 최근 기록 조회  | 최근 기록 조회 | /record/recent | GET
+러닝기록 상세보기 | 러닝기록 상세보기 | /record/detail/:id | GET
+
+
+# 🥇 랭킹
+기능  | 뷰 | URL | method
+------------- | ------------- | ------------- | ------------- 
+이달의 러너 | 유저 랭킹 | /ranking/runner| GET
+졌.잘.싸  | 유저 랭킹 | /ranking/loser | GET
+명예의 전당 | 유저 랭킹 | /ranking/winner | GET
+
+
+
