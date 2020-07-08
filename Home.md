@@ -5,23 +5,23 @@
 [회원가입](https://github.com/RunnersHi/RunnersHi_Server/wiki/회원가입)| 회원가입 | /users/register| POST
 [중복확인](https://github.com/RunnersHi/RunnersHi_Server/wiki/중복확인)| 중복확인 버튼 | /users/duplicates | POST
 [마이페이지](https://github.com/RunnersHi/RunnersHi_Server/wiki/마이페이지)| 마이페이지 | /users/myProfile | GET
-[프로필 수정](https://github.com/RunnersHi/RunnersHi_Server/wiki/프로필_수정) | 프로필 수정 | /users/modify | POST
-[다른 유저 프로필 조회](https://github.com/RunnersHi/RunnersHi_Server/wiki/다른_유저_프로필_조회) | 다른 유저 프로필 조회 | /users/profile/:id | GET
+[프로필 수정](https://github.com/RunnersHi/RunnersHi_Server/wiki/프로필-수정) | 프로필 수정 | /users/modify | POST
+[다른 유저 프로필 조회](https://github.com/RunnersHi/RunnersHi_Server/wiki/다른-유저-프로필_조회) | 다른 유저 프로필 조회 | /users/profile/:id | GET
 
 
 # 📝 기록
 기능  | 뷰 | URL | method
 ------------- | ------------- | ------------- | ------------- 
-나의 최근 기록 조회  | 최근 기록 조회 | /record/recent | GET
-러닝기록 상세보기 | 러닝기록 상세보기 | /record/detail/:id | GET
+[나의 최근 기록 조회](https://github.com/RunnersHi/RunnersHi_Server/wiki/나의-최근-기록=조회)| 최근 기록 조회 | /record/recent | GET
+[러닝기록 상세보기](https://github.com/RunnersHi/RunnersHi_Server/wiki/러닝기록-상세보기)| 러닝기록 상세보기 | /record/detail/:id | GET
 
 
 # 🥇 랭킹
 기능  | 뷰 | URL | method
 ------------- | ------------- | ------------- | ------------- 
-이달의 러너 | 유저 랭킹 | /ranking/runner| GET
-졌.잘.싸  | 유저 랭킹 | /ranking/loser | GET
-명예의 전당 | 유저 랭킹 | /ranking/winner | GET
+[이달의 러너](https://github.com/RunnersHi/RunnersHi_Server/wiki/이달의-러너)| 유저 랭킹 | /ranking/runner| GET
+[졌.잘.싸](https://github.com/RunnersHi/RunnersHi_Server/wiki/졌.잘.싸)| 유저 랭킹 | /ranking/loser | GET
+[명예의 전당](https://github.com/RunnersHi/RunnersHi_Server/wiki/명예의-전당)| 유저 랭킹 | /ranking/winner | GET
 
 
 
