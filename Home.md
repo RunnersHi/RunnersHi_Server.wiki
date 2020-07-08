@@ -1,12 +1,12 @@
 # 🏃 유저
 기능  | 뷰 | URL | method
 ------------- | ------------- | ------------- | ------------- 
-로그인  | 로그인 | /users/login | POST
-회원가입 | 회원가입 | /users/register| POST
-중복확인 | 중복확인 버튼 | /users/duplicates | POST
-마이페이지 | 마이페이지 | /users/myProfile | GET
-프로필 수정 | 프로필 수정 | /users/modify | POST
-다른 유저 프로필 조회 | 다른 유저 프로필 조회 | /users/profile/:id | GET
+[로그인](https://github.com/RunnersHi/RunnersHi_Server/wiki/로그인)| 로그인 | /users/login | POST
+[회원가입](https://github.com/RunnersHi/RunnersHi_Server/wiki/회원가입)| 회원가입 | /users/register| POST
+[중복확인](https://github.com/RunnersHi/RunnersHi_Server/wiki/중복확인)| 중복확인 버튼 | /users/duplicates | POST
+[마이페이지](https://github.com/RunnersHi/RunnersHi_Server/wiki/마이페이지)| 마이페이지 | /users/myProfile | GET
+[프로필 수정](https://github.com/RunnersHi/RunnersHi_Server/wiki/프로필_수정) | 프로필 수정 | /users/modify | POST
+[다른 유저 프로필 조회](https://github.com/RunnersHi/RunnersHi_Server/wiki/다른_유저_프로필_조회) | 다른 유저 프로필 조회 | /users/profile/:id | GET
 
 
 # 📝 기록
