@@ -7,7 +7,6 @@
 마이페이지 | 마이페이지 | /users/myProfile | GET
 프로필 수정 | 프로필 수정 | /users/modify | POST
 다른 유저 프로필 조회 | 다른 유저 프로필 조회 | /users/profile/:id | GET
-다른 유저 badge 조회 | 다른 유저 프로필 조회 | /users/profile/:id | GET
 
 
 # 📝 기록
