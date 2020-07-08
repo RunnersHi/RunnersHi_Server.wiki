@@ -23,5 +23,7 @@
 [졌.잘.싸](https://github.com/RunnersHi/RunnersHi_Server/wiki/졌.잘.싸)| 유저 랭킹 | /ranking/loser | GET
 [명예의 전당](https://github.com/RunnersHi/RunnersHi_Server/wiki/명예의-전당)| 유저 랭킹 | /ranking/winner | GET
 
+# ❌ [Error Message](https://github.com/RunnersHi/RunnersHi_Server/wiki/Error-Message)
+
 
 
