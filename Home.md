@@ -12,7 +12,7 @@
 # 📝 기록
 기능  | 뷰 | URL | method
 ------------- | ------------- | ------------- | ------------- 
-[나의 최근 기록 조회](https://github.com/RunnersHi/RunnersHi_Server/wiki/나의-최근-기록=조회)| 최근 기록 조회 | /record/recent | GET
+[나의 최근 기록 조회](https://github.com/RunnersHi/RunnersHi_Server/wiki/나의-최근-기록-조회)| 최근 기록 조회 | /record/recent | GET
 [러닝기록 상세보기](https://github.com/RunnersHi/RunnersHi_Server/wiki/러닝기록-상세보기)| 러닝기록 상세보기 | /record/detail/:id | GET
 
 
