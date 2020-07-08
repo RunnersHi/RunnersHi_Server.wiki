@@ -26,7 +26,7 @@
 # 🤼 매칭
 기능  | URL | method
 ------------- | ------------- | ------------- 
-[매칭 상대 찾기] (https://github.com/RunnersHi/RunnersHi_Server/wiki/매칭-상대-찾기) | /matching | SOCKET
+[매칭 상대 찾기](https://github.com/RunnersHi/RunnersHi_Server/wiki/매칭-상대-찾기) | /matching | SOCKET
 
 # ❌ [Error Message](https://github.com/RunnersHi/RunnersHi_Server/wiki/Error-Message)
 
