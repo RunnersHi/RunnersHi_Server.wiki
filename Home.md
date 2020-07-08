@@ -23,6 +23,11 @@
 [졌.잘.싸](https://github.com/RunnersHi/RunnersHi_Server/wiki/졌.잘.싸)| 유저 랭킹 | /ranking/loser | GET
 [명예의 전당](https://github.com/RunnersHi/RunnersHi_Server/wiki/명예의-전당)| 유저 랭킹 | /ranking/winner | GET
 
+# 🥇 매칭
+기능  | URL | method
+------------- | ------------- | ------------- 
+매칭 | /matching | SOCKET
+
 # ❌ [Error Message](https://github.com/RunnersHi/RunnersHi_Server/wiki/Error-Message)
 
 
