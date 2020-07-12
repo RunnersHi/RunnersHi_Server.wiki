@@ -4,8 +4,8 @@ GET |/record/run/:run_idx| 러닝기록 상세보기 - pace, time
 
 * run_idx : 러닝 idx
 
-<img width="246" alt="running detail" src="">
-<img width="246" alt="running detail" src="">
+<img width="246" alt="running detail" src="https://github.com/RunnersHi/RunnersHi_Server/blob/master/runners_server/readmeimg/RecDetailActivity_win.png">
+<img width="246" alt="running detail" src="https://github.com/RunnersHi/RunnersHi_Server/blob/master/runners_server/readmeimg/RecDetailActivity_fail.png">
 
 
 # Request Header
