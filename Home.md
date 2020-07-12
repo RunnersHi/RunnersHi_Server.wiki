@@ -14,7 +14,7 @@
 ------------- | ------------- | ------------- | ------------- 
 [모든 기록 조회]()| 모든 기록 조회 | /record/all | GET
 [러닝기록 상세보기 - 좌표, 날짜](https://github.com/RunnersHi/RunnersHi_Server/wiki/러닝기록-상세보기)| 러닝기록 상세보기 | /record/detail/:run_idx | GET
-[러닝기록 상세보기 - pace, time, ]() | 러닝기록 상세보기 - 러닝기록 |  /record/run/:run_idx
+[러닝기록 상세보기 - pace, time, ]() | 러닝기록 상세보기 - 러닝기록 |  /record/run/:run_idx | GET
 [상대방 USER 기록 조회]()| 상대방 USER 기록 조회 | /opponent/:game_idx | GET 
 [최근 기록 조회]()| 최근 기록 조회 | /record/recent | GET
 [배지 조회]()| 배지 조회 | /record/badge | GET
