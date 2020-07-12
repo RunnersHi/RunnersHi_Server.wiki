@@ -12,16 +12,22 @@
 # 📝 기록
 기능  | 뷰 | URL | method
 ------------- | ------------- | ------------- | ------------- 
-[나의 기록 조회](https://github.com/RunnersHi/RunnersHi_Server/wiki/나의-기록-조회)| 최근 기록 조회 | /record/recent | GET
-[러닝기록 상세보기](https://github.com/RunnersHi/RunnersHi_Server/wiki/러닝기록-상세보기)| 러닝기록 상세보기 | /record/detail/:id | GET
+[모든 기록 조회]()| 모든 기록 조회 | /record/all | GET
+[러닝기록 상세보기 - 좌표, 날짜](https://github.com/RunnersHi/RunnersHi_Server/wiki/러닝기록-상세보기)| 러닝기록 상세보기 | /record/detail/:run_idx | GET
+[러닝기록 상세보기 - pace, time, ]() | 러닝기록 상세보기 - 러닝기록 |  /record/run/:run_idx
+[상대방 USER 기록 조회]()| 상대방 USER 기록 조회 | /opponent/:game_idx | GET 
+[최근 기록 조회]()| 최근 기록 조회 | /record/recent | GET
+[배지 조회]()| 배지 조회 | /record/badge | GET
 
 
 # 🥇 랭킹
 기능  | 뷰 | URL | method
 ------------- | ------------- | ------------- | ------------- 
-[이달의 러너](https://github.com/RunnersHi/RunnersHi_Server/wiki/이달의-러너)| 유저 랭킹 | /ranking/runner| GET
-[졌.잘.싸](https://github.com/RunnersHi/RunnersHi_Server/wiki/졌.잘.싸)| 유저 랭킹 | /ranking/loser | GET
-[명예의 전당](https://github.com/RunnersHi/RunnersHi_Server/wiki/명예의-전당)| 유저 랭킹 | /ranking/winner | GET
+[이달의 러너 조회](https://github.com/RunnersHi/RunnersHi_Server/wiki/이달의-러너)| 유저 랭킹 | /ranking/runner| GET
+[졌.잘.싸 조회](https://github.com/RunnersHi/RunnersHi_Server/wiki/졌.잘.싸)| 유저 랭킹 | /ranking/loser | GET
+[명예의 전당 조회](https://github.com/RunnersHi/RunnersHi_Server/wiki/명예의-전당)| 유저 랭킹 | /ranking/winner | GET
+[랭킹에 오른 러너 조회]()| 랭킹 러너 detail 조회 | /ranking/detail/:user_idx | GET
+
 
 # 🤼 매칭
 기능  | URL | method
