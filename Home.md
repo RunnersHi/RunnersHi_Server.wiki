@@ -29,10 +29,11 @@
 [랭킹에 오른 러너 조회](https://github.com/RunnersHi/RunnersHi_Server/wiki/%EB%9E%AD%ED%82%B9%EC%97%90-%EC%98%A4%EB%A5%B8-%EB%9F%AC%EB%84%88-%EC%A1%B0%ED%9A%8C)| 랭킹 러너 detail 조회 | /ranking/detail/:user_idx | GET
 
 
-# 🤼 매칭
-기능  | URL | method
-------------- | ------------- | ------------- 
-[매칭 상대 찾기](https://github.com/RunnersHi/RunnersHi_Server/wiki/매칭-상대-찾기) | /matching | SOCKET
+# 🤼 매칭 (소켓 통신)
+
+* [매칭 상대 찾기](https://github.com/RunnersHi/RunnersHi_Server/wiki/매칭-상대-찾기)
+* [매칭 상대 찾기](https://github.com/RunnersHi/RunnersHi_Server/wiki/매칭-상대-찾기)
+
 
 # ❌ [Error Message](https://github.com/RunnersHi/RunnersHi_Server/wiki/Error-Message)
 
