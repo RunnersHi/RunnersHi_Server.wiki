@@ -32,7 +32,11 @@
 # 🤼 매칭 (소켓 통신)
 
 * [매칭 상대 찾기](https://github.com/RunnersHi/RunnersHi_Server/wiki/매칭-상대-찾기)
-* [매칭 상대 찾기](https://github.com/RunnersHi/RunnersHi_Server/wiki/매칭-상대-찾기)
+* [매칭 중단하기](https://github.com/RunnersHi/RunnersHi_Server/wiki/매칭-중단하기)
+* [러닝 대기 화면](https://github.com/RunnersHi/RunnersHi_Server/wiki/러닝-대기-화면)
+* [러닝 중 정보 전달](https://github.com/RunnersHi/RunnersHi_Server/wiki/러닝-중-정보-전달)
+* [러닝 중단](https://github.com/RunnersHi/RunnersHi_Server/wiki/러닝-중단)
+* [러닝 종료 후 결과 비교](https://github.com/RunnersHi/RunnersHi_Server/wiki/러닝-종료-후-결과-비교)
 
 
 # ❌ [Error Message](https://github.com/RunnersHi/RunnersHi_Server/wiki/Error-Message)
