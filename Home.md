@@ -18,6 +18,7 @@
 [상대방 USER 기록 조회](https://github.com/RunnersHi/RunnersHi_Server/wiki/%EB%8B%A4%EB%A5%B8-%EC%9C%A0%EC%A0%80-%ED%94%84%EB%A1%9C%ED%95%84-%EC%A1%B0%ED%9A%8C)| 상대방 USER 기록 조회 | /record/opponent/:user_idx | GET 
 [최근 기록 조회](https://github.com/RunnersHi/RunnersHi_Server/wiki/%EC%B5%9C%EA%B7%BC%EA%B8%B0%EB%A1%9D%EC%A1%B0%ED%9A%8C)| 최근 기록 조회 | /record/recent | GET
 [배지 조회](https://github.com/RunnersHi/RunnersHi_Server/wiki/%EB%B0%B0%EC%A7%80-%EC%A1%B0%ED%9A%8C)| 배지 조회 | /record/badge | GET
+[배지 상세보기](https://github.com/RunnersHi/RunnersHi_Server/wiki/%EB%B0%B0%EC%A7%80-%EC%A1%B0%ED%9A%8C)| 배지 상세보기 | /record/badge/detail/:flag | GET
 
 
 # 🥇 랭킹
