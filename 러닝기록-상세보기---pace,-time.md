@@ -35,10 +35,10 @@ GET |/record/run/:run_idx| 러닝기록 상세보기 - pace, time
 👎 fail
 ```json
 {
-    "status": 200,
-    "success": true,
-    "message": "조회 성공 BUT 데이터는 없습니다.",
-    "result": {}
+    "status": 400,
+    "success": false,
+    "message": "파라미터가 잘못되었습니다.",
+    "description": "invalid parameter"
 }
 ```
 
