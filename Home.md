@@ -20,6 +20,7 @@
 [매칭 상대방 데이터](https://github.com/RunnersHi/RunnersHi_Server/wiki/%EB%A7%A4%EC%B9%AD-%EC%83%81%EB%8C%80%EB%B0%A9-%EB%8D%B0%EC%9D%B4%ED%84%B0)| 매칭 상대방 데이터 | /record/match/opponent| POST 
 [배지 조회](https://github.com/RunnersHi/RunnersHi_Server/wiki/%EB%B0%B0%EC%A7%80-%EC%A1%B0%ED%9A%8C)| 배지 조회 | /record/badge | GET
 [배지 상세보기](https://github.com/RunnersHi/RunnersHi_Server/wiki/배지-상세-조회)| 배지 상세보기 | /record/badge/detail/:flag | GET
+[나의 기록과 러닝](https://github.com/RunnersHi/RunnersHi_Server/wiki/나의-기록과-러닝)| 나의 기록과 러닝 | /record/run/withme| POST 
 [러닝기록 결과전송](https://github.com/RunnersHi/RunnersHi_Server/wiki/러닝기록-결과전송)| 러닝기록 결과전송 | /record/run/post| POST 
 
 
