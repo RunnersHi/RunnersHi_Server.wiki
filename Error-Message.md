@@ -6,97 +6,85 @@
     "message": "잘못된 요청입니다.",
     "description": "Bad Request"
   },
-  "401": {
+  "LOGIN_FAIL": {
     "status": 401,
     "success" : false,
     "message": "로그인에 실패하였습니다.",
     "description": "Login Fail"
   },
-
-  "1400" : {
-    "status": 400,
-    "success" : false,
-    "message": "1",
-    "description": "Exist id"
-  },
-  "1401": {
-    "status": 400,
-    "success" : false,
-    "message": "2",
-    "description": "Exist nickname"
-  },
-  "1402": {
+  "NON_EXIST_ID": {
     "status": 400,
     "success" : false,
     "message": "아이디가 존재하지 않습니다.",
-    "description": "Not Exist ID"
+    "description": "Non Exist ID"
   },
-  "1403": {
-    "status": 403,
-    "success" : false,
-    "message": "비밀번호가 틀렸습니다.",
-    "description": "Passwords no not match"
-  },
-  "1404": {
+  "EXIST_ID": {
     "status": 400,
     "success" : false,
-    "message": "비밀번호가 일치하지 않습니다",
-    "description": "Passwords no not match"
+    "message": "아이디가 존재합니다.",
+    "description": "Exist ID"
   },
-  "1405": {
+  "EXIST_NICKNAME": {
     "status": 400,
     "success" : false,
-    "message": "이미 승인 절차가 진행된 유저입니다.",
-    "description": "Already confirm user"
-  },
-  "1406": {
-    "status": 400,
-    "success" : false,
-    "message": "중복된 데이터입니다.",
-    "description": "Already Existent data"
-  },
-  "1407": {
-    "status": 400,
-    "success" : false,
-    "message": "존재하지 않는 데이터입니다.",
-    "description": "Nonexistent data"
+    "message": "닉네임이 존재합니다.",
+    "description": "Exist nickname"
   },
 
-  "1700": {
+  "NON_EXISTENT_DATA": {
     "status": 403,
     "success" : false,
     "message": "맞지 않는 데이터입니다.",
-    "description": "Nonexistent data"
+    "result": "Nonexistent data"
+  },
+  "CODITION_NOT_MATCH" : {
+    "status": 400,
+    "success": true,
+    "message": "조건에 맞지 않는 데이터입니다.",
+    "result": ""
+  },
+  
+  "ACCESS_NON_DATA_FOR_IDX" : {
+    "status": 400,
+    "success": true,
+    "message": "데이터가 없는 idx로 접근했습니다. token or 파라미터를 확인해주시고, 아 난 잘못 일도 없다!! 생각하시면 서버에게 요청하세요:-)",
+    "result": ""
   },
 
 
-  "9401": {
+  "NO_EXIST_PARAMETER": {
+    "status": 400,
+    "success" : false,
+    "message": "필요한 파라미터가 존재하지 않습니다.",
+    "description": "invalid parameter"
+  },
+  "WRONG_PARM": {
     "status": 400,
     "success" : false,
     "message": "파라미터가 잘못되었습니다.",
     "description": "invalid parameter"
   },
-  "9402": {
-    "status": 403,
+  "EMPTY_TOKEN": {
+    "status": 400,
     "success" : false,
-    "message": "권한이 없습니다.",
-    "description": "Do not have permission"
+    "message": "토큰 값이 없습니다.",
+    "description": "Empty token"
   },
-  "10401": {
-    "status": 401,
+  "EXPIRED_TOKEN": {
+    "status": 400,
     "success" : false,
     "message": "만료된 인증 토큰 입니다.",
     "description": "expired token"
-  },
-  "10403": {
-    "status": 403,
+  }, 
+  "INVALID_TOKEN": {
+    "status": 400,
     "success" : false,
-    "message": "잘못된 인증 방식입니다.",
-    "description": "invalid authentication"
+    "message": "유효하지 않은 토큰값입니다.",
+    "description": "invalid token"
   },
 
 
-  "500": {
+  "SERVER_ERROR": {
     "status": 500,
     "success" : false,
     "message": "서버 오류",
@@ -111,6 +99,12 @@
     "status": 400,
     "success" : false,
     "message": "500 Error"
+  },
+  "INVALID_AUTH": {
+    "status": 403,
+    "success" : false,
+    "message": "잘못된 인증 방식입니다.",
+    "description": "invalid authentication"
   }
 }
 ```
