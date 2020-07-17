@@ -25,10 +25,11 @@ GET |/record/run/:run_idx| 러닝기록 상세보기 - pace, time
     "success": true,
     "message": "러너의 러닝 기록(pace,time) 조회 성공",
     "result": {
-        "distance": 235,
-        "time": 1800,
-        "pace": 7659.5745,
-        "result": 2
+        "distance": 4563,
+        "time": "04:30:15",
+        "pace_minute": 59,
+        "pace_second": 10,
+        "result": 1
     }
 }
 
