@@ -16,7 +16,6 @@
 [러닝기록 상세보기 - pace, time ](https://github.com/RunnersHi/RunnersHi_Server/wiki/%EB%9F%AC%EB%8B%9D%EA%B8%B0%EB%A1%9D-%EC%83%81%EC%84%B8%EB%B3%B4%EA%B8%B0---pace,-time) | 러닝기록 상세보기 - 러닝기록 |  /record/run/:run_idx | GET
 [러닝기록 상세보기 - 상대방 기록](https://github.com/RunnersHi/RunnersHi_Server/wiki/%EB%9F%AC%EB%8B%9D%EA%B8%B0%EB%A1%9D%EC%83%81%EC%84%B8---%EC%83%81%EB%8C%80%EB%B0%A9-%EA%B8%B0%EB%A1%9D-%EC%A1%B0%ED%9A%8C)| 상대방 USER 기록 조회 | /record/opponent/:game_idx| GET 
 [최근 기록 조회](https://github.com/RunnersHi/RunnersHi_Server/wiki/%EC%B5%9C%EA%B7%BC%EA%B8%B0%EB%A1%9D%EC%A1%B0%ED%9A%8C)| 최근 기록 조회 | /record/recent| GET 
-[매칭 상대방 데이터](https://github.com/RunnersHi/RunnersHi_Server/wiki/%EB%A7%A4%EC%B9%AD-%EC%83%81%EB%8C%80%EB%B0%A9-%EB%8D%B0%EC%9D%B4%ED%84%B0)| 매칭 상대방 데이터 | /record/match/opponent| POST 
 [배지 조회](https://github.com/RunnersHi/RunnersHi_Server/wiki/%EB%B0%B0%EC%A7%80-%EC%A1%B0%ED%9A%8C)| 배지 조회 | /record/badge | GET
 [배지 상세보기](https://github.com/RunnersHi/RunnersHi_Server/wiki/배지-상세-조회)| 배지 상세보기 | /record/badge/detail/:flag | GET
 [나의 기록과 러닝](https://github.com/RunnersHi/RunnersHi_Server/wiki/나의-기록과-러닝)| 나의 기록과 러닝 | /record/run/withme| POST 
